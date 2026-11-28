@@ -1,0 +1,10 @@
+// Cloudflare Workers config: serves this folder as a static site.
+// "name" must match the Worker in the Cloudflare dashboard ("shmeck"), or the build will fail.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "shmeck",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./"
+  }
+}

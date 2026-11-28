@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="געשמאק של שבת!">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;900&amp;display=swap');
+      .main { font-family: 'Frank Ruhl Libre', serif; font-weight: 900; }
+      .sub  { font-family: 'Frank Ruhl Libre', serif; font-weight: 500; }
+    </style>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E3A1"/>
+      <stop offset="0.45" stop-color="#D4A84B"/>
+      <stop offset="0.7" stop-color="#B8862E"/>
+      <stop offset="1" stop-color="#E9C979"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#2A1A14"/>
+      <stop offset="1" stop-color="#120B08"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Badge -->
+  <circle cx="300" cy="300" r="290" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="272" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="300" cy="300" r="260" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.6"/>
+
+  <!-- Steam -->
+  <g fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round">
+    <path d="M262 168 c-14 -16 14 -28 0 -46"/>
+    <path d="M300 160 c-14 -18 14 -32 0 -52"/>
+    <path d="M338 168 c-14 -16 14 -28 0 -46"/>
+  </g>
+
+  <!-- Pot -->
+  <g fill="url(#gold)">
+    <rect x="292" y="180" width="16" height="10" rx="4"/>
+    <path d="M222 196 h156 a8 8 0 0 1 0 16 h-156 a8 8 0 0 1 0 -16z"/>
+    <path d="M232 216 h136 v28 a30 30 0 0 1 -30 30 h-76 a30 30 0 0 1 -30 -30z"/>
+    <path d="M232 226 h-14 a8 8 0 0 0 0 16 h14z"/>
+    <path d="M368 226 h14 a8 8 0 0 1 0 16 h-14z"/>
+  </g>
+
+  <!-- Name -->
+  <text x="300" y="380" text-anchor="middle" class="main" font-size="104" fill="url(#gold)" direction="rtl">געשמאק</text>
+
+  <!-- Divider -->
+  <g stroke="#D4A84B" stroke-width="2">
+    <line x1="150" y1="412" x2="250" y2="412"/>
+    <line x1="350" y1="412" x2="450" y2="412"/>
+  </g>
+  <path d="M300 404 l8 8 l-8 8 l-8 -8z" fill="url(#gold)"/>
+
+  <text x="300" y="470" text-anchor="middle" class="sub" font-size="50" fill="#F3E6C8" direction="rtl">של שבת!</text>
+
+  <text x="300" y="525" text-anchor="middle" class="sub" font-size="20" fill="#D4A84B" letter-spacing="3" direction="rtl">באר שבע · כשר למהדרין</text>
+</svg>
